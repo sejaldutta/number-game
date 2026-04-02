@@ -1,0 +1,66 @@
+html{
+    font-family: sans-serif;}
+body{
+    background-color: #212121;
+    color: #ffffff;
+}
+.container{
+    background-color: #474747;
+    color:#fff;
+    box-sizing: border-box;
+    /* in border-box The specified width and height include the content, padding, and borders */
+    text-align: center;
+    width: 80vw;
+    height: 95vh;
+    font-size: 25px;
+    margin: auto;
+    border-radius: 20px;
+}
+h1{
+    background-color: #161616;
+    color:#fff;
+border-top-left-radius: 20px;
+border-top-right-radius: 20px;
+}
+p{
+    font-size: 16px;
+    margin-top: 20px;
+}
+#guesses{
+    font-size: 55px;
+    margin-top:120px;
+    color: #fff;
+}
+#Userguess{
+    height: 40px;
+    width: 250px;
+    border: 5px solid grey;
+    margin-top: 20px;
+    font-size: 20px;
+}
+#sbt{
+    height: 44px;
+    width: 200px;
+    background-color: black;
+    margin-top: 50px;
+    border-radius: 10px;
+    color:white;
+    font-size: 20px;
+}
+.loworhigh{
+    font-size: 25px;
+}
+#grow{
+    color:red;
+    font-size: 30px;
+}
+.growmore{
+    width: 250px;
+    margin: auto;
+   background-color: rgb(43, 192, 43);
+ /* padding: 0.5px 5px; */
+ padding-left: 5px;
+ padding-right: 5px;
+ font-size: 20px;
+ border-radius: 20px;
+}
